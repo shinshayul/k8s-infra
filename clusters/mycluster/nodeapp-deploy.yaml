@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: eks-example
-        image: shinshayul/nodeapp-git:1.0.0
+        image: shinshayul/nodeapp-git:1.0.1
         imagePullPolicy: Always
         ports:
         - containerPort: 8080
